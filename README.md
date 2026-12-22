@@ -11,6 +11,10 @@ Java 25 port of [`HVAC-IR-Control`](https://github.com/KimMoritz/HVAC-IR-Control
   - `PigpioFfmTransmitter`: calls `libpigpio.so` directly using the Java 25 Foreign Function & Memory (FFM) API (no JNI build required).
   - `LoggingWaveTransmitter`: mock/dry-run backend for development and testing without Raspberry Pi hardware.
 
+## Hardware & Wiring
+
+See **[docs/WIRING.md](docs/WIRING.md)** for the parts list, simple breadboard wiring diagram, transistor pinout warning, and Raspberry Pi `libpigpio.so` setup instructions.
+
 ## Build & Test
 
 Requires **Java 25 (LTS)** and **Maven 3.9+**.
